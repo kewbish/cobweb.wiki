@@ -14,6 +14,10 @@ This is an onboarding modal that pops up when you first install the extension:
 
 As an incentive for teens new to the blockchain to get their first tokens and to get involved with the Cobweb community, we're offering a small amount of ETH to new users. Click the button in the second onboarding slide to request verification, and to receive your top-up. See below for verification details.
 
+## Receiving Payments
+
+To receive payments, go to the [Account Page](https://github.com/kewbish/cobweb/wiki/Cobweb-Tags-&-Account-Page) and copy your Cobweb tag. Any content that your Cobweb tag is found in will be monetized, if you're verified in the Cobweb community. For example, including your Cobweb tag in an Instagram post, Twitter thread, or personal blog page will all initiate streams.
+
 ## About Cobweb Verification
 
 As a community for teens by teens, we aim to limit the amount of spam and abuse possible. We've made the decision to limit streaming payments to only accounts that have been verified and added into the community. If your account hasn't been verified, you can still stream payments out, but you won't be able to receive streams even if your Cobweb tag is listed in some content.
