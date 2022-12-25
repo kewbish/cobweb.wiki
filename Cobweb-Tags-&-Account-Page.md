@@ -14,6 +14,8 @@ This is the account page:
 
 ![image](https://user-images.githubusercontent.com/45278276/209456185-fb3e9882-8ccd-4ce1-8db9-99d6319b7963.png)
 
+On the first visit, a Metamask popup will appear asking you to sign a message. Please click 'confirm' - this **does not** grant access to any of your tokens, and is just a way for Cobweb to uniquely identify your account.
+
 There are two main parts to this page: your Cobweb tag and your Cobweb custodial wallet details.
 
 To copy your Cobweb tag, click the 'copy' button.
