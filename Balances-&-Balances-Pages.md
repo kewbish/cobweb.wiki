@@ -1,5 +1,7 @@
 ## About Cobweb Balances
 
+The wallet you access through Metamask is entirely owned and controlled by you. Cobweb **cannot** access funds without your consent. Various Metamask popup windows will appear to confirm any time funds are being requested, like when a stream starts and ends - please take the time to read and understand them!
+
 Balances that are displayed in Cobweb generally refer to [Supertoken](https://docs.superfluid.finance/superfluid/developers/super-tokens) balances. These are a special type of token that hold the same value as the 'normal' chain-native token, and can be exchanged with each other. Don't be alarmed if they differ from your normal Ethereum balance. If there's any confusion, feel free to ask on the [discussions board](https://github.com/kewbish/cobweb/discussions).
 
 ## Balances Pages
