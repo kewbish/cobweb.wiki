@@ -4,6 +4,8 @@ The wallet you access through Metamask is entirely owned and controlled by you. 
 
 Balances that are displayed in Cobweb generally refer to [Supertoken](https://docs.superfluid.finance/superfluid/developers/super-tokens) balances. These are a special type of token that hold the same value as the 'normal' chain-native token, and can be exchanged with each other. Don't be alarmed if they differ from your normal Ethereum balance. If there's any confusion, feel free to ask on the [discussions board](https://github.com/kewbish/cobweb/discussions).
 
+Displayed balances are usually rounded. Most can be hovered over to show a popup with their exact value.
+
 ## Balances Pages
 
 This is the balances page:
