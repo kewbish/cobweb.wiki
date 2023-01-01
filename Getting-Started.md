@@ -1,6 +1,6 @@
 ## Downloads and Requirements
 
-You can install the extension [here](https://github.com/kewbish/cobweb/releases/tag/v0.0.1). It will shortly be available on the Chrome Web store.   
+You can install the extension [here](https://github.com/kewbish/cobweb/releases/latest). It will shortly be available on the Chrome Web store.   
 For now, follow the installation instructions below.
 - Download `cobweb.crx`.
 - Open `chrome://extensions` and enable developer mode in the upper-right.
