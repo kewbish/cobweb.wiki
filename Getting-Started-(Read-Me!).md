@@ -3,8 +3,7 @@
 You can install the extension [here](https://github.com/kewbish/cobweb/releases/latest). It will shortly be available on the Chrome Web store.   
 For now, follow the installation instructions below.
 - Download `cobweb.crx`.
-- Open `chrome://extensions` and enable developer mode in the upper-right.
-- Click 'Load unpacked', then select `cobweb.crx`.
+- Open `chrome://extensions` and drag `cobweb.crx` from your file explorer to Chrome.
 - Make sure you have [MetaMask](https://metamask.io) installed and have created and logged into a wallet before clicking the Cobweb icon to open the extension.
 
 Alternatively, you can build from source by cloning this repository and running `npm run start`, then loading the contents of `build/` in `chrome://extensions`.
@@ -24,6 +23,29 @@ As an incentive for teens new to the blockchain to get their first tokens and to
 ## Receiving Payments
 
 To receive payments, go to the [Account Page](https://github.com/kewbish/cobweb/wiki/Cobweb-Tags-&-Account-Page) and copy your Cobweb tag. Any content that your Cobweb tag is found in will be monetized, if you're verified in the Cobweb community. For example, including your Cobweb tag in an Instagram post, Twitter thread, or personal blog page will all initiate streams.
+
+## Streaming Payments
+You will automatically start streaming payments when you open a page that has a valid Cobweb tag on it. Metamask will show you a popup that looks like this:
+
+You can change the gas to be lower, which will cost less tokens but will take more time to process. Click confirm on these popups - they allow a stream to begin from your Metamask wallet to another Cobweb user's wallet. If you deny this operation, called a transaction, the stream won't go through.
+
+When you close a tab that's currently streaming or click 'Cancel stream' on the main Cobweb page, Metamask will show you a popup that looks like this:
+![image](https://user-images.githubusercontent.com/45278276/210265693-6b71fa7e-6fb6-4bbf-bb19-fed72da7969b.png)
+
+It's important to click confirm - otherwise, your stream won't close and you'll continue to be spending tokens. 
+
+These popups may show up frequently as you open monetized content, so be sure to understand how to confirm transactions.
+
+## Getting Your Cobweb Tag
+When you first click on your profile picture, Metamask will show you a popup that looks like this:
+![image](https://user-images.githubusercontent.com/45278276/210265562-da13acfa-96be-4b20-bb5d-2ef3d873cf94.png)
+
+This is a signature request - it's how the blockchain verifies a message comes from you and not an impersonator. Cobweb uses signatures to create your Cobweb Tag, which is a unique identifier that allows payments to be streamed to you.
+
+Open the Cobweb extension and click on your profile picture again. You'll see a string of letters and numbers with `COBWEB:` at the start. That's your Cobweb tag, and any page that has that tag on it will stream payments to you.
+
+## Receiving Payments
+You'll see your ETHx balance going up in the Cobweb app as you receive payments. You can check who sent you incoming streams via the [Superfluid.finance dashboard](https://app.superfluid.finance) - the addresses will be the same as the first part of the user's Cobweb tag.
 
 ## About Cobweb Verification
 
