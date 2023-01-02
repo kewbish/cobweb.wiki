@@ -27,9 +27,12 @@ To receive payments, go to the [Account Page](https://github.com/kewbish/cobweb/
 ## Streaming Payments
 You will automatically start streaming payments when you open a page that has a valid Cobweb tag on it. Metamask will show you a popup that looks like this:
 
+![image](https://user-images.githubusercontent.com/45278276/210266325-3cd6d916-77d8-460f-8022-eb4f64ea5c39.png)
+
 You can change the gas to be lower, which will cost less tokens but will take more time to process. Click confirm on these popups - they allow a stream to begin from your Metamask wallet to another Cobweb user's wallet. If you deny this operation, called a transaction, the stream won't go through.
 
 When you close a tab that's currently streaming or click 'Cancel stream' on the main Cobweb page, Metamask will show you a popup that looks like this:
+
 ![image](https://user-images.githubusercontent.com/45278276/210265693-6b71fa7e-6fb6-4bbf-bb19-fed72da7969b.png)
 
 It's important to click confirm - otherwise, your stream won't close and you'll continue to be spending tokens. 
@@ -38,6 +41,7 @@ These popups may show up frequently as you open monetized content, so be sure to
 
 ## Getting Your Cobweb Tag
 When you first click on your profile picture, Metamask will show you a popup that looks like this:
+
 ![image](https://user-images.githubusercontent.com/45278276/210265562-da13acfa-96be-4b20-bb5d-2ef3d873cf94.png)
 
 This is a signature request - it's how the blockchain verifies a message comes from you and not an impersonator. Cobweb uses signatures to create your Cobweb Tag, which is a unique identifier that allows payments to be streamed to you.
