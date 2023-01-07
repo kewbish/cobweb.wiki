@@ -1,10 +1,8 @@
 ## Downloads and Requirements
 
-You can install the extension [here](https://github.com/kewbish/cobweb/releases/latest). It will shortly be available on the Chrome Web store.   
-For now, follow the installation instructions below.
-- Download `cobweb.crx`.
-- Open `chrome://extensions` and drag `cobweb.crx` from your file explorer to Chrome.
-- Make sure you have [MetaMask](https://metamask.io) installed and have created and logged into a wallet before clicking the Cobweb icon to open the extension.
+You can install the extension [here](https://chrome.google.com/webstore/detail/cobweb/agdomcadfhkpkcjceenogkiglbhgpclg). 
+
+<small><em>Make sure you have [MetaMask](https://metamask.io) installed and have created and logged into a wallet before clicking the Cobweb icon to open the extension.</em></small>
 
 Alternatively, you can build from source by cloning this repository and running `npm run start`, then loading the contents of `build/` in `chrome://extensions`.
 
