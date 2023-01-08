@@ -1,6 +1,6 @@
 ## Downloads and Requirements
 
-You can install the extension [here](https://chrome.google.com/webstore/detail/cobweb/agdomcadfhkpkcjceenogkiglbhgpclg). 
+You can install the extension [here](https://chrome.google.com/webstore/detail/cobweb/agdomcadfhkpkcjceenogkiglbhgpclg). (Please note that this may not be the latest version due to Chrome Webstore review delays. [This link](https://github.com/kewbish/cobweb/releases/latest) will always point to the latest version.)  
 
 <small><em>Make sure you have [MetaMask](https://metamask.io) installed and have created and logged into a wallet before clicking the Cobweb icon to open the extension.</em></small>
 
