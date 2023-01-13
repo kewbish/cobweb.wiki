@@ -4,4 +4,4 @@ Welcome to the Cobweb wiki!
 
 This wiki houses all documentation and tutorial guides for monetizing content with Cobweb. 
 
-[Download the extension here](https://github.com/kewbish/cobweb/releases/latest), or ask questions on the [Discussions page](https://github.com/kewbish/cobweb/discussions)!
+[Download the extension here](https://chrome.google.com/webstore/detail/cobweb/agdomcadfhkpkcjceenogkiglbhgpclg/), or ask questions on the [Discussions page](https://github.com/kewbish/cobweb/discussions)!
