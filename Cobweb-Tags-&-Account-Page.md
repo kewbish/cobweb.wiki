@@ -23,3 +23,5 @@ To copy your Cobweb tag, click the 'copy' button.
 To access your Cobweb wallet details, including the wallet address and private key, click the 'Show Cobweb Wallet' button. Ensure this information remains private to you, as anyone with this information can spend tokens on your behalf up to the limit you set, just like Cobweb does.
 
 It is accessible by clicking any of the profile pictures on any page within Cobweb. (N.B. - these are generated from your wallet address with [Jazzicons](https://www.npmjs.com/package/@metamask/jazzicon)!)
+
+You can also re-request verification here if you skipped it in onboarding.
