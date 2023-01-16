@@ -12,6 +12,7 @@ Where can I...?:
 Go here by clicking your profile picture on any Cobweb page.
 - view my Cobweb tag
 - view my Cobweb wallet details (including private key and address)
+- re-request verification and bonus ETH if you skipped it when downloading the extension
 
 ## Settings Page
 Go here by clicking 'Edit stream settings' on the main Cobweb page.
