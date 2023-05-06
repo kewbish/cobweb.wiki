@@ -6,13 +6,12 @@ Where can I...?:
 - choose what account to use with Cobweb
 - verify my Cobweb account
 - learn what Cobweb is
-- receive a small ETH top-up
 
 ## Account Page
 Go here by clicking your profile picture on any Cobweb page.
 - view my Cobweb tag
 - view my Cobweb wallet details (including private key and address)
-- re-request verification and bonus ETH if you skipped it when downloading the extension
+- re-request verification if you skipped it when downloading the extension
 
 ## Settings Page
 Go here by clicking 'Edit stream settings' on the main Cobweb page.
